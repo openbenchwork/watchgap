@@ -1,0 +1,775 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "rapid_file_burst",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": false,
+  "missed_count": 1,
+  "missed": [
+    "burst-002.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 150,
+  "minimized": true,
+  "original_event_count": 149,
+  "minimized_event_count": 149,
+  "replay": {
+    "paths": 149,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "burst-000.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-001.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-003.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-004.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-005.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-006.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-007.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-008.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-009.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-010.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-011.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-012.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-013.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-014.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-015.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-016.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-017.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-018.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-019.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-020.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-021.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-022.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-023.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-024.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-025.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-026.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-027.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-028.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-029.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-030.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-031.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-032.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-033.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-034.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-035.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-036.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-037.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-038.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-039.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-040.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-041.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-042.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-043.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-044.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-045.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-046.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-047.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-048.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-049.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-050.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-051.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-052.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-053.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-054.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-055.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-056.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-057.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-058.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-059.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-060.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-061.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-062.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-063.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-064.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-065.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-066.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-067.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-068.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-069.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-070.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-071.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-072.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-073.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-074.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-075.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-076.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-077.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-078.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-079.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-080.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-081.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-082.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-083.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-084.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-085.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-086.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-087.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-088.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-089.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-090.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-091.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-092.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-093.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-094.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-095.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-096.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-097.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-098.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-099.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-100.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-101.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-102.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-103.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-104.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-105.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-106.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-107.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-108.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-109.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-110.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-111.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-112.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-113.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-114.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-115.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-116.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-117.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-118.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-119.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-120.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-121.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-122.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-123.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-124.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-125.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-126.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-127.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-128.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-129.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-130.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-131.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-132.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-133.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-134.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-135.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-136.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-137.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-138.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-139.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-140.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-141.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-142.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-143.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-144.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-145.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-146.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-147.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-148.txt"
+    },
+    {
+      "event": "create",
+      "path": "burst-149.txt"
+    }
+  ],
+  "actual_paths": {
+    "burst-000.txt": "file",
+    "burst-001.txt": "file",
+    "burst-002.txt": "file",
+    "burst-003.txt": "file",
+    "burst-004.txt": "file",
+    "burst-005.txt": "file",
+    "burst-006.txt": "file",
+    "burst-007.txt": "file",
+    "burst-008.txt": "file",
+    "burst-009.txt": "file",
+    "burst-010.txt": "file",
+    "burst-011.txt": "file",
+    "burst-012.txt": "file",
+    "burst-013.txt": "file",
+    "burst-014.txt": "file",
+    "burst-015.txt": "file",
+    "burst-016.txt": "file",
+    "burst-017.txt": "file",
+    "burst-018.txt": "file",
+    "burst-019.txt": "file",
+    "burst-020.txt": "file",
+    "burst-021.txt": "file",
+    "burst-022.txt": "file",
+    "burst-023.txt": "file",
+    "burst-024.txt": "file",
+    "burst-025.txt": "file",
+    "burst-026.txt": "file",
+    "burst-027.txt": "file",
+    "burst-028.txt": "file",
+    "burst-029.txt": "file",
+    "burst-030.txt": "file",
+    "burst-031.txt": "file",
+    "burst-032.txt": "file",
+    "burst-033.txt": "file",
+    "burst-034.txt": "file",
+    "burst-035.txt": "file",
+    "burst-036.txt": "file",
+    "burst-037.txt": "file",
+    "burst-038.txt": "file",
+    "burst-039.txt": "file",
+    "burst-040.txt": "file",
+    "burst-041.txt": "file",
+    "burst-042.txt": "file",
+    "burst-043.txt": "file",
+    "burst-044.txt": "file",
+    "burst-045.txt": "file",
+    "burst-046.txt": "file",
+    "burst-047.txt": "file",
+    "burst-048.txt": "file",
+    "burst-049.txt": "file",
+    "burst-050.txt": "file",
+    "burst-051.txt": "file",
+    "burst-052.txt": "file",
+    "burst-053.txt": "file",
+    "burst-054.txt": "file",
+    "burst-055.txt": "file",
+    "burst-056.txt": "file",
+    "burst-057.txt": "file",
+    "burst-058.txt": "file",
+    "burst-059.txt": "file",
+    "burst-060.txt": "file",
+    "burst-061.txt": "file",
+    "burst-062.txt": "file",
+    "burst-063.txt": "file",
+    "burst-064.txt": "file",
+    "burst-065.txt": "file",
+    "burst-066.txt": "file",
+    "burst-067.txt": "file",
+    "burst-068.txt": "file",
+    "burst-069.txt": "file",
+    "burst-070.txt": "file",
+    "burst-071.txt": "file",
+    "burst-072.txt": "file",
+    "burst-073.txt": "file",
+    "burst-074.txt": "file",
+    "burst-075.txt": "file",
+    "burst-076.txt": "file",
+    "burst-077.txt": "file",
+    "burst-078.txt": "file",
+    "burst-079.txt": "file",
+    "burst-080.txt": "file",
+    "burst-081.txt": "file",
+    "burst-082.txt": "file",
+    "burst-083.txt": "file",
+    "burst-084.txt": "file",
+    "burst-085.txt": "file",
+    "burst-086.txt": "file",
+    "burst-087.txt": "file",
+    "burst-088.txt": "file",
+    "burst-089.txt": "file",
+    "burst-090.txt": "file",
+    "burst-091.txt": "file",
+    "burst-092.txt": "file",
+    "burst-093.txt": "file",
+    "burst-094.txt": "file",
+    "burst-095.txt": "file",
+    "burst-096.txt": "file",
+    "burst-097.txt": "file",
+    "burst-098.txt": "file",
+    "burst-099.txt": "file",
+    "burst-100.txt": "file",
+    "burst-101.txt": "file",
+    "burst-102.txt": "file",
+    "burst-103.txt": "file",
+    "burst-104.txt": "file",
+    "burst-105.txt": "file",
+    "burst-106.txt": "file",
+    "burst-107.txt": "file",
+    "burst-108.txt": "file",
+    "burst-109.txt": "file",
+    "burst-110.txt": "file",
+    "burst-111.txt": "file",
+    "burst-112.txt": "file",
+    "burst-113.txt": "file",
+    "burst-114.txt": "file",
+    "burst-115.txt": "file",
+    "burst-116.txt": "file",
+    "burst-117.txt": "file",
+    "burst-118.txt": "file",
+    "burst-119.txt": "file",
+    "burst-120.txt": "file",
+    "burst-121.txt": "file",
+    "burst-122.txt": "file",
+    "burst-123.txt": "file",
+    "burst-124.txt": "file",
+    "burst-125.txt": "file",
+    "burst-126.txt": "file",
+    "burst-127.txt": "file",
+    "burst-128.txt": "file",
+    "burst-129.txt": "file",
+    "burst-130.txt": "file",
+    "burst-131.txt": "file",
+    "burst-132.txt": "file",
+    "burst-133.txt": "file",
+    "burst-134.txt": "file",
+    "burst-135.txt": "file",
+    "burst-136.txt": "file",
+    "burst-137.txt": "file",
+    "burst-138.txt": "file",
+    "burst-139.txt": "file",
+    "burst-140.txt": "file",
+    "burst-141.txt": "file",
+    "burst-142.txt": "file",
+    "burst-143.txt": "file",
+    "burst-144.txt": "file",
+    "burst-145.txt": "file",
+    "burst-146.txt": "file",
+    "burst-147.txt": "file",
+    "burst-148.txt": "file",
+    "burst-149.txt": "file"
+  }
+}

@@ -14,32 +14,21 @@
     "moved/q/r/f.txt",
     "moved/q/r/g.txt"
   ],
-  "phantom_count": 4,
-  "phantom": [
-    "p",
-    "p/q",
-    "p/q/r",
-    "p/q/r/g.txt"
-  ],
+  "phantom_count": 0,
+  "phantom": [],
   "initial_paths_count": 0,
   "actual_paths_count": 5,
   "minimized": true,
-  "original_event_count": 8,
-  "minimized_event_count": 2,
+  "original_event_count": 7,
+  "minimized_event_count": 1,
   "replay": {
-    "paths": 5,
+    "paths": 1,
     "overflow_reported": false
   },
   "events": [
     {
       "event": "create",
       "path": "moved",
-      "source": "kernel"
-    },
-    {
-      "event": "create",
-      "path": "p/q/r/g.txt",
-      "kind": "file",
       "source": "kernel"
     }
   ],

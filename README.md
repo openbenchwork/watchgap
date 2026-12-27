@@ -28,23 +28,26 @@ files are never hand-edited; rerun the scripts to refresh them.
 - Pinned versions: watchdog 7.1.1, Node 26.15.1, chokidar 6.0.1,
   @parcel/watcher 2.6.0, Go 1.27.5, fsnotify v1.10.1, rustc 1.101.0, notify 9.0.1.
 - Matrix: **222 runs** (6 adapters × 24 normal + 13 injected race scenarios),
-  **148/222 met the scenario expectation**, **0 protocol/anomaly runs**
+  **146/222 met the scenario expectation**, **0 protocol/anomaly runs**
   (every adapter became ready, exited on request, and emitted gap-free
   sequence numbers). Full tables: `reports/summary.md`,
-  `reports/matrix.json`, `reports/matrix.csv`; 78 trace records in
-  `reports/traces/`.
+  `reports/matrix.json`, `reports/matrix.csv`; 80 trace records in
+  `reports/traces/` (every cell whose rebuilt tree differed, including compact
+  summaries for queue-overflow cells).
 
 | Adapter | Library | Normal (24) | Injected (13 race) | `queue_overflow` | What the evidence shows |
 |---|---|---|---|---|---|
 | `watchdog` | watchdog 7.1.1 | 24/24 | 13/13 | signalled (`detected_loss`) | Reconciles recursive watches; passes both modes. |
 | `chokidar` | chokidar 6.0.1 | 23/24 | 13/13 | silent (`silent_loss`) | Passes every injected race; only queue overflow lost events without a signal. |
-| `parcel` | @parcel/watcher 2.6.0 | 12/24 | 0/13 | silent (`silent_loss`) | Loses files in new/moved-in directories in every injected race; 11/13 race scenarios also lose in normal mode. |
+| `parcel` | @parcel/watcher 2.6.0 | 11/24 | 0/13 | silent (`silent_loss`) | Loses files in new/moved-in directories in every injected race; 11/13 race scenarios also lose in normal mode, and one natural-mode burst lost 1 of 150 files. |
 | `fsnotify-naive` | fsnotify v1.10.1 | 11/24 | 0/13 | signalled (`detected_loss`) | Non-recursive public API; the common add-watch-on-Create wrapper loses all 13 race scenarios in both modes. |
 | `fsnotify-reconcile` | fsnotify v1.10.1 | 24/24 | 13/13 | signalled (`detected_loss`) | Same library with watch-then-scan-add-recursively wrapper: passes both modes. |
-| `notify` | notify 9.0.1 | 15/24 | 0/13 | signalled (`detected_loss`) | Loses files in new directories and moved-in trees in every injected race; surfaces overflow via `Flag::Rescan`. |
+| `notify` | notify 9.0.1 | 14/24 | 0/13 | signalled (`detected_loss`) | Loses files in new directories and moved-in trees in every injected race; surfaces overflow via `Flag::Rescan`. |
 
-Normal mode has no injection; natural races depend on machine load. Stress mode
-repeats six race scenarios in normal mode (`experiments/run_stress.py`):
+Normal mode has no injection; natural outcomes depend on machine load (for
+example, in an earlier exploratory run parcel and notify passed a few normal
+scenarios that they lost in the final checked-in run). Stress mode repeats six
+race scenarios in normal mode (`experiments/run_stress.py`):
 
 - **Stress:** 180 normal-mode runs (6 adapters × 6 race scenarios × 5 repeats):
   **74/180 runs (41%) lost paths**, 0 anomalies.
@@ -205,7 +208,7 @@ stopped: two events per file exceed the queue and the kernel emits one
 | `reports/matrix.json` | full matrix rows + scenario/adapter metadata + environment and pins |
 | `reports/matrix.csv` | same rows in CSV |
 | `reports/summary.md` | generated pass counts, failures, injected table, overflow table, anomaly check |
-| `reports/traces/*.json` | 78 trace records: 1-minimal replay-preserving traces for mismatching cells, compact summaries for large overflow bursts |
+| `reports/traces/*.json` | 80 trace records: 1-minimal replay-preserving traces for mismatching cells, compact summaries for large overflow bursts |
 | `reports/stress.json`, `reports/stress.md` | repeated normal-mode runs and per-cell loss rates |
 | `reports/findings.md` | hand-written narrative: results by library, prior art, candidates, limitations |
 
@@ -261,8 +264,10 @@ it.
   freezing execution at an instruction; it needs `strace`/ptrace. Normal-mode
   rates vary with machine load and are not deterministic; stress mode samples
   them.
-- Settle windows are 0.8 s (normal), 1.4 s (injected) and 2.0 s (overflow), chosen
+- Settle windows are 0.8 s (normal), 1.4 s (injected) and 6.0 s (overflow), chosen
   above watchdog's 0.5 s move-event grouper and chokidar's 100 ms atomic window.
+  The overflow settle was raised from 2.0 s after a GitHub-hosted runner showed
+  watchdog still draining queued events at 2.0 s.
 - No maintainer confirmation, upstream issues, or PRs were produced by this
   build. Candidate items are explicitly unconfirmed.
 

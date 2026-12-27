@@ -7,8 +7,9 @@
   "repeat": 1,
   "injected_delay_us": null,
   "overflow_reported": false,
-  "missed_count": 2,
+  "missed_count": 3,
   "missed": [
+    "a/new.txt",
     "a/other.txt",
     "b/base.txt"
   ],
@@ -23,7 +24,7 @@
   "original_event_count": 8,
   "minimized_event_count": 5,
   "replay": {
-    "paths": 5,
+    "paths": 4,
     "overflow_reported": false
   },
   "events": [
@@ -44,13 +45,13 @@
     },
     {
       "event": "create",
-      "path": "c/new.txt",
-      "kind": "file",
+      "path": "a",
       "source": "kernel"
     },
     {
-      "event": "modify",
-      "path": "a/new.txt",
+      "event": "create",
+      "path": "c/new.txt",
+      "kind": "file",
       "source": "kernel"
     }
   ],

@@ -7,66 +7,21 @@
   "repeat": 1,
   "injected_delay_us": null,
   "overflow_reported": false,
-  "missed_count": 48,
+  "missed_count": 3,
   "missed": [
     "dir-1/f-00.txt",
-    "dir-1/f-01.txt",
-    "dir-1/f-02.txt",
-    "dir-3/f-00.txt",
-    "dir-3/f-01.txt",
-    "dir-3/f-02.txt",
-    "dir-3/f-03.txt",
-    "dir-3/f-04.txt",
-    "dir-3/f-05.txt",
-    "dir-3/f-06.txt",
-    "dir-3/f-07.txt",
-    "dir-3/f-08.txt",
-    "dir-3/f-09.txt",
-    "dir-3/f-10.txt",
-    "dir-3/f-11.txt",
-    "dir-3/f-12.txt",
-    "dir-3/f-13.txt",
-    "dir-3/f-14.txt",
-    "dir-4/f-00.txt",
-    "dir-4/f-01.txt",
-    "dir-4/f-02.txt",
-    "dir-4/f-03.txt",
-    "dir-4/f-04.txt",
-    "dir-4/f-05.txt",
-    "dir-4/f-06.txt",
-    "dir-4/f-07.txt",
-    "dir-4/f-08.txt",
-    "dir-4/f-09.txt",
-    "dir-4/f-10.txt",
-    "dir-4/f-11.txt",
-    "dir-4/f-12.txt",
-    "dir-4/f-13.txt",
-    "dir-4/f-14.txt",
-    "dir-5/f-00.txt",
-    "dir-5/f-01.txt",
-    "dir-5/f-02.txt",
-    "dir-5/f-03.txt",
-    "dir-5/f-04.txt",
-    "dir-5/f-05.txt",
-    "dir-5/f-06.txt",
-    "dir-5/f-07.txt",
-    "dir-5/f-08.txt",
-    "dir-5/f-09.txt",
-    "dir-5/f-10.txt",
-    "dir-5/f-11.txt",
-    "dir-5/f-12.txt",
-    "dir-5/f-13.txt",
-    "dir-5/f-14.txt"
+    "dir-2/f-00.txt",
+    "dir-4/f-00.txt"
   ],
   "phantom_count": 0,
   "phantom": [],
   "initial_paths_count": 0,
   "actual_paths_count": 96,
   "minimized": true,
-  "original_event_count": 89,
-  "minimized_event_count": 45,
+  "original_event_count": 178,
+  "minimized_event_count": 87,
   "replay": {
-    "paths": 48,
+    "paths": 93,
     "overflow_reported": false
   },
   "events": [
@@ -161,8 +116,21 @@
       "source": "kernel"
     },
     {
-      "event": "modify",
+      "event": "create",
+      "path": "dir-1/f-01.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-1/f-02.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
       "path": "dir-1/f-03.txt",
+      "kind": "file",
       "source": "kernel"
     },
     {
@@ -228,12 +196,6 @@
     {
       "event": "create",
       "path": "dir-1/f-14.txt",
-      "kind": "file",
-      "source": "kernel"
-    },
-    {
-      "event": "create",
-      "path": "dir-2/f-00.txt",
       "kind": "file",
       "source": "kernel"
     },
@@ -322,21 +284,265 @@
       "source": "kernel"
     },
     {
-      "event": "create",
-      "path": "dir-3",
-      "kind": "dir",
+      "event": "modify",
+      "path": "dir-3/f-00.txt",
       "source": "kernel"
     },
     {
       "event": "create",
-      "path": "dir-4",
-      "kind": "dir",
+      "path": "dir-3/f-01.txt",
+      "kind": "file",
       "source": "kernel"
     },
     {
       "event": "create",
-      "path": "dir-5",
-      "kind": "dir",
+      "path": "dir-3/f-02.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-03.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-04.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-05.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-06.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-07.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-08.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-09.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-10.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-11.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-12.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-13.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-3/f-14.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-01.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-02.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-03.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-04.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-05.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-06.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-07.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-08.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-09.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-10.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-11.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-12.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-13.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-4/f-14.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "modify",
+      "path": "dir-5/f-00.txt",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-01.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-02.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-03.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-04.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-05.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-06.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-07.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-08.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-09.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-10.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-11.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-12.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-13.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "dir-5/f-14.txt",
+      "kind": "file",
       "source": "kernel"
     }
   ],

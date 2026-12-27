@@ -7,25 +7,21 @@
   "repeat": 1,
   "injected_delay_us": null,
   "overflow_reported": false,
-  "missed_count": 4,
+  "missed_count": 3,
   "missed": [
-    "b/new.txt",
     "b/one.txt",
     "b/sub",
     "b/sub/two.txt"
   ],
-  "phantom_count": 2,
-  "phantom": [
-    "a",
-    "a/new.txt"
-  ],
+  "phantom_count": 0,
+  "phantom": [],
   "initial_paths_count": 4,
   "actual_paths_count": 5,
   "minimized": true,
-  "original_event_count": 5,
-  "minimized_event_count": 3,
+  "original_event_count": 4,
+  "minimized_event_count": 2,
   "replay": {
-    "paths": 3,
+    "paths": 2,
     "overflow_reported": false
   },
   "events": [
@@ -35,14 +31,8 @@
       "source": "kernel"
     },
     {
-      "event": "create",
-      "path": "b",
-      "source": "kernel"
-    },
-    {
-      "event": "create",
-      "path": "a/new.txt",
-      "kind": "file",
+      "event": "modify",
+      "path": "b/new.txt",
       "source": "kernel"
     }
   ],

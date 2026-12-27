@@ -95,11 +95,11 @@
   "initial_paths_count": 0,
   "actual_paths_count": 8692,
   "minimized": false,
-  "reason": "8192 events exceeds minimizer limit 1200; stored summary instead",
-  "total_events": 8192,
+  "reason": "8193 events exceeds minimizer limit 1200; stored summary instead",
+  "total_events": 8193,
   "counts_by_event": {
     "create": 4096,
-    "modify": 4095,
+    "modify": 4096,
     "overflow": 1
   },
   "overflow_events": [
@@ -107,7 +107,7 @@
       "event": "overflow",
       "kind": "dir",
       "source": "EventsLostEvent",
-      "seq": 16383
+      "seq": 16385
     }
   ],
   "first_events": [
@@ -354,12 +354,6 @@
   ],
   "last_events": [
     {
-      "event": "create",
-      "path": "ov-04086",
-      "kind": "file",
-      "seq": 16345
-    },
-    {
       "event": "modify",
       "path": "ov-04086",
       "kind": "file",
@@ -468,13 +462,19 @@
       "seq": 16381
     },
     {
+      "event": "modify",
+      "path": "ov-04095",
+      "kind": "file",
+      "seq": 16383
+    },
+    {
       "event": "overflow",
       "kind": "dir",
       "source": "EventsLostEvent",
-      "seq": 16383
+      "seq": 16385
     }
   ],
-  "original_event_count": 8192,
+  "original_event_count": 8193,
   "actual_paths_note": "8692 paths; first 40 shown",
   "actual_paths_sample": [
     "ov-00000",

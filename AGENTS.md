@@ -67,7 +67,8 @@ and a sharded `live` job per adapter family (toolchain setup, live pytest, matri
   0.5 s in `InotifyMoveEventGrouper` and `chokidar` has a 100 ms default `atomic`
   window. `NORMAL_SETTLE_S = 0.8` and `INJECT_SETTLE_S = 1.4` in `runner.py` are
   sized above those; do not lower them without checking move-out and rename
-  scenarios. `queue_overflow` uses a 2.0 s settle to drain the queue.
+  scenarios. `queue_overflow` uses a 6.0 s settle to drain the queue; 2.0 s was
+  too short for watchdog to drain 8192 queued events on a slower CI runner.
 - **Injection only applies to `race_sensitive` scenarios** and delays every
   `inotify_add_watch` call by `delay_us` (default 100 ms). Never call injections
   "deterministic" without rerunning the matrix; the current evidence is in

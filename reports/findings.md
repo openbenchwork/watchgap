@@ -41,33 +41,45 @@ numbers are not edited here; if the scripts are rerun, re-check this file.
 
 ## Headline results
 
+Checked-in matrix: **146/222 runs met the scenario expectation** (6 adapters ×
+24 normal + 13 injected race scenarios), 0 protocol/anomaly runs, 80 trace
+records in `reports/traces/`.
+
 | Adapter | Library | Normal pass | Injected pass (13) | `queue_overflow` | Trace records |
 |---|---|---|---|---|---|
-| `watchdog` | watchdog 7.1.1 | 24/24 | 13/13 | `detected_loss` (signalled) | 0 |
+| `watchdog` | watchdog 7.1.1 | 24/24 | 13/13 | `detected_loss` (signalled) | 1 |
 | `chokidar` | chokidar 6.0.1 | 23/24 | 13/13 | `silent_loss` | 1 |
-| `parcel` | @parcel/watcher 2.6.0 | 12/24 | 0/13 | `silent_loss` | 25 |
-| `fsnotify-naive` | fsnotify v1.10.1 | 11/24 | 0/13 | `detected_loss` (signalled) | 26 |
-| `fsnotify-reconcile` | fsnotify v1.10.1 | 24/24 | 13/13 | `detected_loss` (signalled) | 0 |
-| `notify` | notify 9.0.1 | 15/24 | 0/13 | `detected_loss` (signalled) | 22 |
+| `parcel` | @parcel/watcher 2.6.0 | 11/24 | 0/13 | `silent_loss` | 26 |
+| `fsnotify-naive` | fsnotify v1.10.1 | 11/24 | 0/13 | `detected_loss` (signalled) | 27 |
+| `fsnotify-reconcile` | fsnotify v1.10.1 | 24/24 | 13/13 | `detected_loss` (signalled) | 1 |
+| `notify` | notify 9.0.1 | 14/24 | 0/13 | `detected_loss` (signalled) | 24 |
 
 "Normal pass" counts the `queue_overflow` scenario as passing when the library
 signalled overflow (watchdog, both fsnotify wrappers, notify) and failing when
-it did not (chokidar, parcel). Details and exact missed/phantom counts per cell
-are in `reports/summary.md`.
+it did not (chokidar, parcel). Trace records exist for every cell whose rebuilt
+tree differed, including the `detected_loss` overflow cells that still pass the
+scenario expectation (summary records, not minimized event lists). Details and
+exact missed/phantom counts per cell are in `reports/summary.md`.
 
-Ten scenarios pass for all six adapters in normal mode: `move_in_single_file`,
+Nine scenarios pass for all six adapters in normal mode: `move_in_single_file`,
 `move_out_dir`, `delete_recreate_file`, `atomic_save_existing`,
-`atomic_save_new`, `atomic_save_chain`, `rapid_file_burst`,
-`rapid_same_file_writes`, `rename_file_chain`, `touch_and_chmod_existing`.
-The differentiation comes from the 13 directory/move/delete-recreate race
-scenarios and from `queue_overflow`.
+`atomic_save_new`, `atomic_save_chain`, `rapid_same_file_writes`,
+`rename_file_chain`, `touch_and_chmod_existing`. `rapid_file_burst` failed only
+for parcel in the checked-in run (1 of 150 files lost, 149 events), a
+natural-mode variation under load; the differentiation otherwise comes from
+the 13 directory/move/delete-recreate race scenarios and `queue_overflow`.
 
 ## Findings by library
 
 ### @parcel/watcher 2.6.0 (Node 26.15.1)
 
-- **Normal:** 12/24. Fails 11 of 13 race scenarios plus `queue_overflow`;
-  passes `rapid_nested_burst` and `interleaved_create_delete` in this run.
+- **Normal:** 11/24. Fails 11 of 13 race scenarios, `queue_overflow`, and (in
+  this checked-in run) `rapid_file_burst`, where 1 of 150 files in the already
+  watched root was missed (149 events emitted: `burst-002.txt` missing).
+  Natural-mode outcomes are load-sensitive: this run passed
+  `mkdir_p_delete_recreate` and `interleaved_create_delete`, while an earlier
+  exploratory run passed `rapid_nested_burst` and `interleaved_create_delete`
+  and failed `mkdir_p_delete_recreate`.
 - **Injected:** 0/13, every failure a `silent_loss` with no overflow signal.
   Examples (missed paths): `nested_mkdir_p` 4/5 (`a/b`, `a/b/c`, `a/b/c/d`,
   `a/b/c/d/deep.txt` missing; only `a` reported); `move_in_dir_with_files`
@@ -100,13 +112,13 @@ scenarios and from `queue_overflow`.
 
 ### notify 9.0.1 (rustc 1.101.0)
 
-- **Normal:** 15/24. Fails 9 of the 13 race-sensitive scenarios in this matrix
-  run: `move_in_dir_with_files`, `move_in_deep_tree`,
+- **Normal:** 14/24. Fails 10 of the 13 race-sensitive scenarios in this
+  checked-in matrix run: `move_in_dir_with_files`, `move_in_deep_tree`,
   `move_in_under_new_parent`, `move_within_root_then_write`,
   `delete_recreate_dir`, `rapid_nested_burst`, `rename_dir_swap`,
-  `dir_replaced_by_rename`, `deep_mkdir_rename_parent`. It passes the three
-  `mkdir -p` variants and `interleaved_create_delete` in normal mode.
-  Normal-mode results are load-sensitive; see the stress section.
+  `dir_replaced_by_rename`, `deep_mkdir_rename_parent` and
+  `interleaved_create_delete`. It passes the three `mkdir -p` variants in
+  normal mode. Normal-mode results are load-sensitive; see the stress section.
 - **Injected:** 0/13, all `silent_loss`.
   - `nested_mkdir_p`: only `a/b/c/d/deep.txt` missed; directories were
     reported (matches the pattern in notify issue #1137). Minimized trace
@@ -135,9 +147,9 @@ scenarios and from `queue_overflow`.
     TODO to update the path prefix after `MOVE_SELF`, and notify's own backend
     table documents "Old object, old paths" for inotify renames; this is
     documented/known-code behavior, not a new confirmed bug (see candidates).
-  - `interleaved_create_delete`: failed `silent_loss` in injected mode; in
-    normal mode it passed in the final matrix run and failed in an earlier
-    exploratory run. A manual run emitted `create a`, `delete a/f.txt`,
+  - `interleaved_create_delete`: `silent_loss` in injected mode and in the
+    checked-in normal run (1 missed: `a/g.txt`), while it passed in an earlier
+    normal-mode run. A manual run emitted `create a`, `delete a/f.txt`,
     `delete a`, `create a`, `modify a/g.txt` (no `create a/g.txt`; the oracle
     treats `modify` of an unknown path as existence). This ordering-dependent
     behavior is a candidate observation only.
@@ -248,12 +260,13 @@ not library code:
    overflow; notify surfaces overflow (`Flag::Rescan`) but loses files in new
    directories. watchdog and fsnotify-reconcile do both; parcel does neither;
    fsnotify-naive surfaces overflow but lacks a reconciling wrapper.
-5. **Injection made behavior deterministic in this snapshot.** Normal mode
-   produced some heat-of-the-moment passes (e.g. parcel passed
-   `rapid_nested_burst` and `interleaved_create_delete`; notify passed the
-   `mkdir -p` scenarios), while injection yielded 39/39 matches for the three
+5. **Injection made behavior deterministic in this snapshot.** Normal mode was
+   variable (parcel lost 1 of 150 files in `rapid_file_burst` while passing
+   `mkdir_p_delete_recreate`, and notify lost
+   `interleaved_create_delete` while passing the `mkdir -p` scenarios; an
+   earlier run differed), whereas injection yielded 39/39 matches for the three
    reconciling configurations and 39/39 silent losses for the other three.
-   Stress mode samples the natural rates (see below).
+   Stress mode samples the natural rates (see above).
 
 ## Closest prior art and search caveats
 

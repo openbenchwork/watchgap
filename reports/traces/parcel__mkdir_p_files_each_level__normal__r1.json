@@ -7,8 +7,9 @@
   "repeat": 1,
   "injected_delay_us": null,
   "overflow_reported": false,
-  "missed_count": 4,
+  "missed_count": 5,
   "missed": [
+    "x/f1.txt",
     "x/y",
     "x/y/f2.txt",
     "x/y/z",
@@ -19,16 +20,16 @@
   "initial_paths_count": 0,
   "actual_paths_count": 6,
   "minimized": true,
-  "original_event_count": 2,
+  "original_event_count": 1,
   "minimized_event_count": 1,
   "replay": {
-    "paths": 2,
+    "paths": 1,
     "overflow_reported": false
   },
   "events": [
     {
       "event": "create",
-      "path": "x/f1.txt"
+      "path": "x"
     }
   ],
   "actual_paths": {

@@ -451,7 +451,7 @@ SCENARIOS: list[Scenario] = [
         "check whether the library surfaces the kernel overflow and whether the tree still matches",
         _run_queue_overflow,
         expect="overflow",
-        settle_s=2.0,
+        settle_s=6.0,
         notes="writes max(1000, max_queued_events // 2 + 500) files (capped at 30000) while stopped",
     ),
 ]

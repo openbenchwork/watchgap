@@ -137,13 +137,17 @@ The adapter is given time to deliver events before SIGTERM:
 
 - normal mode: 0.8 s (`NORMAL_SETTLE_S`)
 - injected mode: 1.4 s (`INJECT_SETTLE_S`)
-- `queue_overflow`: 2.0 s (scenario override)
+- `queue_overflow`: 6.0 s (scenario override)
 
 These are longer than library-internal buffering: watchdog's move-event grouper
 holds unmatched `IN_MOVED_FROM` events for 0.5 s, and chokidar's default atomic
 save window is 100 ms. An early version of the runner used 0.45 s and reported
 spurious `move_out_dir` losses for watchdog; that was a settle artifact, fixed
-before any checked-in reports were generated.
+before any checked-in reports were generated. `queue_overflow` first used 2.0 s;
+on a slower GitHub-hosted runner the watchdog adapter was still draining the
+queued events at 2.0 s (7290 of 8192 events + no overflow yet), so the settle
+was raised to 6.0 s to let every adapter drain the queue and deliver its
+overflow signal before the run ends.
 
 ## Deterministic injection with strace
 
