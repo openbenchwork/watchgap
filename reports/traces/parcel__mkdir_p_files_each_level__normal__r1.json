@@ -1,0 +1,42 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "mkdir_p_files_each_level",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": false,
+  "missed_count": 4,
+  "missed": [
+    "x/y",
+    "x/y/f2.txt",
+    "x/y/z",
+    "x/y/z/f3.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 6,
+  "minimized": true,
+  "original_event_count": 2,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 2,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "x/f1.txt"
+    }
+  ],
+  "actual_paths": {
+    "x": "dir",
+    "x/f1.txt": "file",
+    "x/y": "dir",
+    "x/y/f2.txt": "file",
+    "x/y/z": "dir",
+    "x/y/z/f3.txt": "file"
+  }
+}

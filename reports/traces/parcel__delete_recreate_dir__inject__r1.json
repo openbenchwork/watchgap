@@ -1,0 +1,37 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "delete_recreate_dir",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 2,
+  "missed": [
+    "a/b",
+    "a/b/new.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 3,
+  "actual_paths_count": 3,
+  "minimized": true,
+  "original_event_count": 3,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 1,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "delete",
+      "path": "a/b"
+    }
+  ],
+  "actual_paths": {
+    "a": "dir",
+    "a/b": "dir",
+    "a/b/new.txt": "file"
+  }
+}

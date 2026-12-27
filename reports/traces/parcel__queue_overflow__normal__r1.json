@@ -1,0 +1,452 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "queue_overflow",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": false,
+  "missed_count": 500,
+  "missed": [
+    "ov-08192",
+    "ov-08193",
+    "ov-08194",
+    "ov-08195",
+    "ov-08196",
+    "ov-08197",
+    "ov-08198",
+    "ov-08199",
+    "ov-08200",
+    "ov-08201",
+    "ov-08202",
+    "ov-08203",
+    "ov-08204",
+    "ov-08205",
+    "ov-08206",
+    "ov-08207",
+    "ov-08208",
+    "ov-08209",
+    "ov-08210",
+    "ov-08211",
+    "ov-08212",
+    "ov-08213",
+    "ov-08214",
+    "ov-08215",
+    "ov-08216",
+    "ov-08217",
+    "ov-08218",
+    "ov-08219",
+    "ov-08220",
+    "ov-08221",
+    "ov-08222",
+    "ov-08223",
+    "ov-08224",
+    "ov-08225",
+    "ov-08226",
+    "ov-08227",
+    "ov-08228",
+    "ov-08229",
+    "ov-08230",
+    "ov-08231",
+    "ov-08232",
+    "ov-08233",
+    "ov-08234",
+    "ov-08235",
+    "ov-08236",
+    "ov-08237",
+    "ov-08238",
+    "ov-08239",
+    "ov-08240",
+    "ov-08241",
+    "ov-08242",
+    "ov-08243",
+    "ov-08244",
+    "ov-08245",
+    "ov-08246",
+    "ov-08247",
+    "ov-08248",
+    "ov-08249",
+    "ov-08250",
+    "ov-08251",
+    "ov-08252",
+    "ov-08253",
+    "ov-08254",
+    "ov-08255",
+    "ov-08256",
+    "ov-08257",
+    "ov-08258",
+    "ov-08259",
+    "ov-08260",
+    "ov-08261",
+    "ov-08262",
+    "ov-08263",
+    "ov-08264",
+    "ov-08265",
+    "ov-08266",
+    "ov-08267",
+    "ov-08268",
+    "ov-08269",
+    "ov-08270",
+    "ov-08271"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 8692,
+  "minimized": false,
+  "reason": "8192 events exceeds minimizer limit 1200; stored summary instead",
+  "total_events": 8192,
+  "counts_by_event": {
+    "create": 8192
+  },
+  "overflow_events": [],
+  "first_events": [
+    {
+      "event": "create",
+      "path": "ov-00000",
+      "seq": 1
+    },
+    {
+      "event": "create",
+      "path": "ov-00001",
+      "seq": 2
+    },
+    {
+      "event": "create",
+      "path": "ov-00002",
+      "seq": 3
+    },
+    {
+      "event": "create",
+      "path": "ov-00003",
+      "seq": 4
+    },
+    {
+      "event": "create",
+      "path": "ov-00004",
+      "seq": 5
+    },
+    {
+      "event": "create",
+      "path": "ov-00005",
+      "seq": 6
+    },
+    {
+      "event": "create",
+      "path": "ov-00006",
+      "seq": 7
+    },
+    {
+      "event": "create",
+      "path": "ov-00007",
+      "seq": 8
+    },
+    {
+      "event": "create",
+      "path": "ov-00008",
+      "seq": 9
+    },
+    {
+      "event": "create",
+      "path": "ov-00009",
+      "seq": 10
+    },
+    {
+      "event": "create",
+      "path": "ov-00010",
+      "seq": 11
+    },
+    {
+      "event": "create",
+      "path": "ov-00011",
+      "seq": 12
+    },
+    {
+      "event": "create",
+      "path": "ov-00012",
+      "seq": 13
+    },
+    {
+      "event": "create",
+      "path": "ov-00013",
+      "seq": 14
+    },
+    {
+      "event": "create",
+      "path": "ov-00014",
+      "seq": 15
+    },
+    {
+      "event": "create",
+      "path": "ov-00015",
+      "seq": 16
+    },
+    {
+      "event": "create",
+      "path": "ov-00016",
+      "seq": 17
+    },
+    {
+      "event": "create",
+      "path": "ov-00017",
+      "seq": 18
+    },
+    {
+      "event": "create",
+      "path": "ov-00018",
+      "seq": 19
+    },
+    {
+      "event": "create",
+      "path": "ov-00019",
+      "seq": 20
+    },
+    {
+      "event": "create",
+      "path": "ov-00020",
+      "seq": 21
+    },
+    {
+      "event": "create",
+      "path": "ov-00021",
+      "seq": 22
+    },
+    {
+      "event": "create",
+      "path": "ov-00022",
+      "seq": 23
+    },
+    {
+      "event": "create",
+      "path": "ov-00023",
+      "seq": 24
+    },
+    {
+      "event": "create",
+      "path": "ov-00024",
+      "seq": 25
+    },
+    {
+      "event": "create",
+      "path": "ov-00025",
+      "seq": 26
+    },
+    {
+      "event": "create",
+      "path": "ov-00026",
+      "seq": 27
+    },
+    {
+      "event": "create",
+      "path": "ov-00027",
+      "seq": 28
+    },
+    {
+      "event": "create",
+      "path": "ov-00028",
+      "seq": 29
+    },
+    {
+      "event": "create",
+      "path": "ov-00029",
+      "seq": 30
+    },
+    {
+      "event": "create",
+      "path": "ov-00030",
+      "seq": 31
+    },
+    {
+      "event": "create",
+      "path": "ov-00031",
+      "seq": 32
+    },
+    {
+      "event": "create",
+      "path": "ov-00032",
+      "seq": 33
+    },
+    {
+      "event": "create",
+      "path": "ov-00033",
+      "seq": 34
+    },
+    {
+      "event": "create",
+      "path": "ov-00034",
+      "seq": 35
+    },
+    {
+      "event": "create",
+      "path": "ov-00035",
+      "seq": 36
+    },
+    {
+      "event": "create",
+      "path": "ov-00036",
+      "seq": 37
+    },
+    {
+      "event": "create",
+      "path": "ov-00037",
+      "seq": 38
+    },
+    {
+      "event": "create",
+      "path": "ov-00038",
+      "seq": 39
+    },
+    {
+      "event": "create",
+      "path": "ov-00039",
+      "seq": 40
+    }
+  ],
+  "last_events": [
+    {
+      "event": "create",
+      "path": "ov-08172",
+      "seq": 8173
+    },
+    {
+      "event": "create",
+      "path": "ov-08173",
+      "seq": 8174
+    },
+    {
+      "event": "create",
+      "path": "ov-08174",
+      "seq": 8175
+    },
+    {
+      "event": "create",
+      "path": "ov-08175",
+      "seq": 8176
+    },
+    {
+      "event": "create",
+      "path": "ov-08176",
+      "seq": 8177
+    },
+    {
+      "event": "create",
+      "path": "ov-08177",
+      "seq": 8178
+    },
+    {
+      "event": "create",
+      "path": "ov-08178",
+      "seq": 8179
+    },
+    {
+      "event": "create",
+      "path": "ov-08179",
+      "seq": 8180
+    },
+    {
+      "event": "create",
+      "path": "ov-08180",
+      "seq": 8181
+    },
+    {
+      "event": "create",
+      "path": "ov-08181",
+      "seq": 8182
+    },
+    {
+      "event": "create",
+      "path": "ov-08182",
+      "seq": 8183
+    },
+    {
+      "event": "create",
+      "path": "ov-08183",
+      "seq": 8184
+    },
+    {
+      "event": "create",
+      "path": "ov-08184",
+      "seq": 8185
+    },
+    {
+      "event": "create",
+      "path": "ov-08185",
+      "seq": 8186
+    },
+    {
+      "event": "create",
+      "path": "ov-08186",
+      "seq": 8187
+    },
+    {
+      "event": "create",
+      "path": "ov-08187",
+      "seq": 8188
+    },
+    {
+      "event": "create",
+      "path": "ov-08188",
+      "seq": 8189
+    },
+    {
+      "event": "create",
+      "path": "ov-08189",
+      "seq": 8190
+    },
+    {
+      "event": "create",
+      "path": "ov-08190",
+      "seq": 8191
+    },
+    {
+      "event": "create",
+      "path": "ov-08191",
+      "seq": 8192
+    }
+  ],
+  "original_event_count": 8192,
+  "actual_paths_note": "8692 paths; first 40 shown",
+  "actual_paths_sample": [
+    "ov-00000",
+    "ov-00001",
+    "ov-00002",
+    "ov-00003",
+    "ov-00004",
+    "ov-00005",
+    "ov-00006",
+    "ov-00007",
+    "ov-00008",
+    "ov-00009",
+    "ov-00010",
+    "ov-00011",
+    "ov-00012",
+    "ov-00013",
+    "ov-00014",
+    "ov-00015",
+    "ov-00016",
+    "ov-00017",
+    "ov-00018",
+    "ov-00019",
+    "ov-00020",
+    "ov-00021",
+    "ov-00022",
+    "ov-00023",
+    "ov-00024",
+    "ov-00025",
+    "ov-00026",
+    "ov-00027",
+    "ov-00028",
+    "ov-00029",
+    "ov-00030",
+    "ov-00031",
+    "ov-00032",
+    "ov-00033",
+    "ov-00034",
+    "ov-00035",
+    "ov-00036",
+    "ov-00037",
+    "ov-00038",
+    "ov-00039"
+  ]
+}

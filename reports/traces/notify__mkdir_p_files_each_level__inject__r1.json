@@ -1,0 +1,43 @@
+{
+  "adapter": "notify",
+  "library": "notify",
+  "library_version": "9.0.1",
+  "scenario": "mkdir_p_files_each_level",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 3,
+  "missed": [
+    "x/f1.txt",
+    "x/y/f2.txt",
+    "x/y/z/f3.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 6,
+  "minimized": true,
+  "original_event_count": 3,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 3,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "x/y/z",
+      "kind": "dir",
+      "source": "kernel"
+    }
+  ],
+  "actual_paths": {
+    "x": "dir",
+    "x/f1.txt": "file",
+    "x/y": "dir",
+    "x/y/f2.txt": "file",
+    "x/y/z": "dir",
+    "x/y/z/f3.txt": "file"
+  }
+}

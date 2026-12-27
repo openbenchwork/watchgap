@@ -1,0 +1,30 @@
+{
+  "adapter": "fsnotify-naive",
+  "library": "fsnotify",
+  "library_version": "v1.10.1",
+  "scenario": "dir_replaced_by_rename",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": false,
+  "missed_count": 1,
+  "missed": [
+    "a/fresh.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 1,
+  "actual_paths_count": 2,
+  "minimized": true,
+  "original_event_count": 2,
+  "minimized_event_count": 0,
+  "replay": {
+    "paths": 1,
+    "overflow_reported": false
+  },
+  "events": [],
+  "actual_paths": {
+    "a": "dir",
+    "a/fresh.txt": "file"
+  }
+}

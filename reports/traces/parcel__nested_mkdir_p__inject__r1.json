@@ -1,0 +1,41 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "nested_mkdir_p",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 4,
+  "missed": [
+    "a/b",
+    "a/b/c",
+    "a/b/c/d",
+    "a/b/c/d/deep.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 1,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 1,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "a"
+    }
+  ],
+  "actual_paths": {
+    "a": "dir",
+    "a/b": "dir",
+    "a/b/c": "dir",
+    "a/b/c/d": "dir",
+    "a/b/c/d/deep.txt": "file"
+  }
+}

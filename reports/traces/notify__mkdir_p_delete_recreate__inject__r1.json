@@ -1,0 +1,38 @@
+{
+  "adapter": "notify",
+  "library": "notify",
+  "library_version": "9.0.1",
+  "scenario": "mkdir_p_delete_recreate",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 1,
+  "missed": [
+    "a/b/g.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 3,
+  "minimized": true,
+  "original_event_count": 5,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 2,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "a/b",
+      "kind": "dir",
+      "source": "kernel"
+    }
+  ],
+  "actual_paths": {
+    "a": "dir",
+    "a/b": "dir",
+    "a/b/g.txt": "file"
+  }
+}

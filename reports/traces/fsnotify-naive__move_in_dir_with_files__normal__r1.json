@@ -1,0 +1,45 @@
+{
+  "adapter": "fsnotify-naive",
+  "library": "fsnotify",
+  "library_version": "v1.10.1",
+  "scenario": "move_in_dir_with_files",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": false,
+  "missed_count": 5,
+  "missed": [
+    "incoming/one.txt",
+    "incoming/sub",
+    "incoming/sub/deep",
+    "incoming/sub/deep/three.txt",
+    "incoming/sub/two.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 6,
+  "minimized": true,
+  "original_event_count": 1,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 1,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "incoming",
+      "kind": "dir",
+      "source": "kernel"
+    }
+  ],
+  "actual_paths": {
+    "incoming": "dir",
+    "incoming/one.txt": "file",
+    "incoming/sub": "dir",
+    "incoming/sub/deep": "dir",
+    "incoming/sub/deep/three.txt": "file",
+    "incoming/sub/two.txt": "file"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "move_in_deep_tree",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 9,
+  "missed": [
+    "moved/l1",
+    "moved/l1/empty",
+    "moved/l1/l2",
+    "moved/l1/l2/empty-two",
+    "moved/l1/l2/empty-two/.keep",
+    "moved/l1/l2/l3",
+    "moved/l1/l2/l3/l4",
+    "moved/l1/l2/l3/l4/empty-deep",
+    "moved/l1/l2/l3/l4/file.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 10,
+  "minimized": true,
+  "original_event_count": 1,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 1,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "moved"
+    }
+  ],
+  "actual_paths": {
+    "moved": "dir",
+    "moved/l1": "dir",
+    "moved/l1/empty": "dir",
+    "moved/l1/l2": "dir",
+    "moved/l1/l2/empty-two": "dir",
+    "moved/l1/l2/empty-two/.keep": "file",
+    "moved/l1/l2/l3": "dir",
+    "moved/l1/l2/l3/l4": "dir",
+    "moved/l1/l2/l3/l4/empty-deep": "dir",
+    "moved/l1/l2/l3/l4/file.txt": "file"
+  }
+}

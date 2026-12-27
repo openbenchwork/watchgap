@@ -1,0 +1,14 @@
+[package]
+name = "notify-adapter"
+version = "0.1.0"
+edition = "2021"
+description = "watchgap adapter for the notify crate"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+notify = "=9.0.1"
+
+[profile.release]
+opt-level = 2
+debug = false

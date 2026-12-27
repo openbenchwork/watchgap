@@ -1,0 +1,44 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "move_within_root_then_write",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": false,
+  "missed_count": 3,
+  "missed": [
+    "b/one.txt",
+    "b/sub",
+    "b/sub/two.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 4,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 4,
+  "minimized_event_count": 2,
+  "replay": {
+    "paths": 2,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "delete",
+      "path": "a"
+    },
+    {
+      "event": "create",
+      "path": "b/new.txt"
+    }
+  ],
+  "actual_paths": {
+    "b": "dir",
+    "b/new.txt": "file",
+    "b/one.txt": "file",
+    "b/sub": "dir",
+    "b/sub/two.txt": "file"
+  }
+}

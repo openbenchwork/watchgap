@@ -1,0 +1,42 @@
+{
+  "adapter": "fsnotify-naive",
+  "library": "fsnotify",
+  "library_version": "v1.10.1",
+  "scenario": "move_in_under_new_parent",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": false,
+  "missed_count": 3,
+  "missed": [
+    "vendor/pkg/README",
+    "vendor/pkg/module",
+    "vendor/pkg/module/m.py"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 2,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 2,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "vendor/pkg",
+      "kind": "dir",
+      "source": "kernel"
+    }
+  ],
+  "actual_paths": {
+    "vendor": "dir",
+    "vendor/pkg": "dir",
+    "vendor/pkg/README": "file",
+    "vendor/pkg/module": "dir",
+    "vendor/pkg/module/m.py": "file"
+  }
+}

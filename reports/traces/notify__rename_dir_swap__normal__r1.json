@@ -1,0 +1,64 @@
+{
+  "adapter": "notify",
+  "library": "notify",
+  "library_version": "9.0.1",
+  "scenario": "rename_dir_swap",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": false,
+  "missed_count": 2,
+  "missed": [
+    "a/other.txt",
+    "b/base.txt"
+  ],
+  "phantom_count": 2,
+  "phantom": [
+    "c",
+    "c/new.txt"
+  ],
+  "initial_paths_count": 4,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 8,
+  "minimized_event_count": 5,
+  "replay": {
+    "paths": 5,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "delete",
+      "path": "a",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "b",
+      "source": "kernel"
+    },
+    {
+      "event": "delete",
+      "path": "c",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "c/new.txt",
+      "kind": "file",
+      "source": "kernel"
+    },
+    {
+      "event": "modify",
+      "path": "a/new.txt",
+      "source": "kernel"
+    }
+  ],
+  "actual_paths": {
+    "a": "dir",
+    "a/new.txt": "file",
+    "a/other.txt": "file",
+    "b": "dir",
+    "b/base.txt": "file"
+  }
+}

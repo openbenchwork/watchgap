@@ -1,0 +1,49 @@
+{
+  "adapter": "fsnotify-naive",
+  "library": "fsnotify",
+  "library_version": "v1.10.1",
+  "scenario": "move_within_root_then_write",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 4,
+  "missed": [
+    "b/new.txt",
+    "b/one.txt",
+    "b/sub",
+    "b/sub/two.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 4,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 3,
+  "minimized_event_count": 2,
+  "replay": {
+    "paths": 1,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "delete",
+      "path": "a",
+      "kind": "dir",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "b",
+      "kind": "dir",
+      "source": "kernel"
+    }
+  ],
+  "actual_paths": {
+    "b": "dir",
+    "b/new.txt": "file",
+    "b/one.txt": "file",
+    "b/sub": "dir",
+    "b/sub/two.txt": "file"
+  }
+}

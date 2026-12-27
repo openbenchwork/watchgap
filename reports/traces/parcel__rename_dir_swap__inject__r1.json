@@ -1,0 +1,49 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "rename_dir_swap",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 2,
+  "missed": [
+    "a/other.txt",
+    "b/base.txt"
+  ],
+  "phantom_count": 1,
+  "phantom": [
+    "a/base.txt"
+  ],
+  "initial_paths_count": 4,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 4,
+  "minimized_event_count": 3,
+  "replay": {
+    "paths": 4,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "a/new.txt"
+    },
+    {
+      "event": "create",
+      "path": "b"
+    },
+    {
+      "event": "delete",
+      "path": "c"
+    }
+  ],
+  "actual_paths": {
+    "a": "dir",
+    "a/new.txt": "file",
+    "a/other.txt": "file",
+    "b": "dir",
+    "b/base.txt": "file"
+  }
+}

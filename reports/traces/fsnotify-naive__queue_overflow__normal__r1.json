@@ -1,0 +1,578 @@
+{
+  "adapter": "fsnotify-naive",
+  "library": "fsnotify",
+  "library_version": "v1.10.1",
+  "scenario": "queue_overflow",
+  "mode": "normal",
+  "repeat": 1,
+  "injected_delay_us": null,
+  "overflow_reported": true,
+  "missed_count": 500,
+  "missed": [
+    "ov-08192",
+    "ov-08193",
+    "ov-08194",
+    "ov-08195",
+    "ov-08196",
+    "ov-08197",
+    "ov-08198",
+    "ov-08199",
+    "ov-08200",
+    "ov-08201",
+    "ov-08202",
+    "ov-08203",
+    "ov-08204",
+    "ov-08205",
+    "ov-08206",
+    "ov-08207",
+    "ov-08208",
+    "ov-08209",
+    "ov-08210",
+    "ov-08211",
+    "ov-08212",
+    "ov-08213",
+    "ov-08214",
+    "ov-08215",
+    "ov-08216",
+    "ov-08217",
+    "ov-08218",
+    "ov-08219",
+    "ov-08220",
+    "ov-08221",
+    "ov-08222",
+    "ov-08223",
+    "ov-08224",
+    "ov-08225",
+    "ov-08226",
+    "ov-08227",
+    "ov-08228",
+    "ov-08229",
+    "ov-08230",
+    "ov-08231",
+    "ov-08232",
+    "ov-08233",
+    "ov-08234",
+    "ov-08235",
+    "ov-08236",
+    "ov-08237",
+    "ov-08238",
+    "ov-08239",
+    "ov-08240",
+    "ov-08241",
+    "ov-08242",
+    "ov-08243",
+    "ov-08244",
+    "ov-08245",
+    "ov-08246",
+    "ov-08247",
+    "ov-08248",
+    "ov-08249",
+    "ov-08250",
+    "ov-08251",
+    "ov-08252",
+    "ov-08253",
+    "ov-08254",
+    "ov-08255",
+    "ov-08256",
+    "ov-08257",
+    "ov-08258",
+    "ov-08259",
+    "ov-08260",
+    "ov-08261",
+    "ov-08262",
+    "ov-08263",
+    "ov-08264",
+    "ov-08265",
+    "ov-08266",
+    "ov-08267",
+    "ov-08268",
+    "ov-08269",
+    "ov-08270",
+    "ov-08271"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 8692,
+  "minimized": false,
+  "reason": "16385 events exceeds minimizer limit 1200; stored summary instead",
+  "total_events": 16385,
+  "counts_by_event": {
+    "create": 8192,
+    "modify": 8192,
+    "overflow": 1
+  },
+  "overflow_events": [
+    {
+      "event": "overflow",
+      "source": "ErrEventOverflow",
+      "seq": 16385
+    }
+  ],
+  "first_events": [
+    {
+      "event": "create",
+      "path": "ov-00000",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 1
+    },
+    {
+      "event": "modify",
+      "path": "ov-00000",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 2
+    },
+    {
+      "event": "create",
+      "path": "ov-00001",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 3
+    },
+    {
+      "event": "modify",
+      "path": "ov-00001",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 4
+    },
+    {
+      "event": "create",
+      "path": "ov-00002",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 5
+    },
+    {
+      "event": "modify",
+      "path": "ov-00002",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 6
+    },
+    {
+      "event": "create",
+      "path": "ov-00003",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 7
+    },
+    {
+      "event": "modify",
+      "path": "ov-00003",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 8
+    },
+    {
+      "event": "create",
+      "path": "ov-00004",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 9
+    },
+    {
+      "event": "modify",
+      "path": "ov-00004",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 10
+    },
+    {
+      "event": "create",
+      "path": "ov-00005",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 11
+    },
+    {
+      "event": "modify",
+      "path": "ov-00005",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 12
+    },
+    {
+      "event": "create",
+      "path": "ov-00006",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 13
+    },
+    {
+      "event": "modify",
+      "path": "ov-00006",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 14
+    },
+    {
+      "event": "create",
+      "path": "ov-00007",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 15
+    },
+    {
+      "event": "modify",
+      "path": "ov-00007",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16
+    },
+    {
+      "event": "create",
+      "path": "ov-00008",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 17
+    },
+    {
+      "event": "modify",
+      "path": "ov-00008",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 18
+    },
+    {
+      "event": "create",
+      "path": "ov-00009",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 19
+    },
+    {
+      "event": "modify",
+      "path": "ov-00009",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 20
+    },
+    {
+      "event": "create",
+      "path": "ov-00010",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 21
+    },
+    {
+      "event": "modify",
+      "path": "ov-00010",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 22
+    },
+    {
+      "event": "create",
+      "path": "ov-00011",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 23
+    },
+    {
+      "event": "modify",
+      "path": "ov-00011",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 24
+    },
+    {
+      "event": "create",
+      "path": "ov-00012",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 25
+    },
+    {
+      "event": "modify",
+      "path": "ov-00012",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 26
+    },
+    {
+      "event": "create",
+      "path": "ov-00013",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 27
+    },
+    {
+      "event": "modify",
+      "path": "ov-00013",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 28
+    },
+    {
+      "event": "create",
+      "path": "ov-00014",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 29
+    },
+    {
+      "event": "modify",
+      "path": "ov-00014",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 30
+    },
+    {
+      "event": "create",
+      "path": "ov-00015",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 31
+    },
+    {
+      "event": "modify",
+      "path": "ov-00015",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 32
+    },
+    {
+      "event": "create",
+      "path": "ov-00016",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 33
+    },
+    {
+      "event": "modify",
+      "path": "ov-00016",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 34
+    },
+    {
+      "event": "create",
+      "path": "ov-00017",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 35
+    },
+    {
+      "event": "modify",
+      "path": "ov-00017",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 36
+    },
+    {
+      "event": "create",
+      "path": "ov-00018",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 37
+    },
+    {
+      "event": "modify",
+      "path": "ov-00018",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 38
+    },
+    {
+      "event": "create",
+      "path": "ov-00019",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 39
+    },
+    {
+      "event": "modify",
+      "path": "ov-00019",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 40
+    }
+  ],
+  "last_events": [
+    {
+      "event": "modify",
+      "path": "ov-08182",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16366
+    },
+    {
+      "event": "create",
+      "path": "ov-08183",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16367
+    },
+    {
+      "event": "modify",
+      "path": "ov-08183",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16368
+    },
+    {
+      "event": "create",
+      "path": "ov-08184",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16369
+    },
+    {
+      "event": "modify",
+      "path": "ov-08184",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16370
+    },
+    {
+      "event": "create",
+      "path": "ov-08185",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16371
+    },
+    {
+      "event": "modify",
+      "path": "ov-08185",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16372
+    },
+    {
+      "event": "create",
+      "path": "ov-08186",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16373
+    },
+    {
+      "event": "modify",
+      "path": "ov-08186",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16374
+    },
+    {
+      "event": "create",
+      "path": "ov-08187",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16375
+    },
+    {
+      "event": "modify",
+      "path": "ov-08187",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16376
+    },
+    {
+      "event": "create",
+      "path": "ov-08188",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16377
+    },
+    {
+      "event": "modify",
+      "path": "ov-08188",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16378
+    },
+    {
+      "event": "create",
+      "path": "ov-08189",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16379
+    },
+    {
+      "event": "modify",
+      "path": "ov-08189",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16380
+    },
+    {
+      "event": "create",
+      "path": "ov-08190",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16381
+    },
+    {
+      "event": "modify",
+      "path": "ov-08190",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16382
+    },
+    {
+      "event": "create",
+      "path": "ov-08191",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16383
+    },
+    {
+      "event": "modify",
+      "path": "ov-08191",
+      "kind": "file",
+      "source": "kernel",
+      "seq": 16384
+    },
+    {
+      "event": "overflow",
+      "source": "ErrEventOverflow",
+      "seq": 16385
+    }
+  ],
+  "original_event_count": 16385,
+  "actual_paths_note": "8692 paths; first 40 shown",
+  "actual_paths_sample": [
+    "ov-00000",
+    "ov-00001",
+    "ov-00002",
+    "ov-00003",
+    "ov-00004",
+    "ov-00005",
+    "ov-00006",
+    "ov-00007",
+    "ov-00008",
+    "ov-00009",
+    "ov-00010",
+    "ov-00011",
+    "ov-00012",
+    "ov-00013",
+    "ov-00014",
+    "ov-00015",
+    "ov-00016",
+    "ov-00017",
+    "ov-00018",
+    "ov-00019",
+    "ov-00020",
+    "ov-00021",
+    "ov-00022",
+    "ov-00023",
+    "ov-00024",
+    "ov-00025",
+    "ov-00026",
+    "ov-00027",
+    "ov-00028",
+    "ov-00029",
+    "ov-00030",
+    "ov-00031",
+    "ov-00032",
+    "ov-00033",
+    "ov-00034",
+    "ov-00035",
+    "ov-00036",
+    "ov-00037",
+    "ov-00038",
+    "ov-00039"
+  ]
+}

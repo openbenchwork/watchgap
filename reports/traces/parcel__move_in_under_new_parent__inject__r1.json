@@ -1,0 +1,41 @@
+{
+  "adapter": "parcel",
+  "library": "@parcel/watcher",
+  "library_version": "2.6.0",
+  "scenario": "move_in_under_new_parent",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 4,
+  "missed": [
+    "vendor/pkg",
+    "vendor/pkg/README",
+    "vendor/pkg/module",
+    "vendor/pkg/module/m.py"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 1,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 1,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "vendor"
+    }
+  ],
+  "actual_paths": {
+    "vendor": "dir",
+    "vendor/pkg": "dir",
+    "vendor/pkg/README": "file",
+    "vendor/pkg/module": "dir",
+    "vendor/pkg/module/m.py": "file"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "adapter": "fsnotify-naive",
+  "library": "fsnotify",
+  "library_version": "v1.10.1",
+  "scenario": "rename_dir_swap",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 3,
+  "missed": [
+    "a/new.txt",
+    "a/other.txt",
+    "b/base.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 4,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 6,
+  "minimized_event_count": 4,
+  "replay": {
+    "paths": 2,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "delete",
+      "path": "a",
+      "kind": "dir",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "b",
+      "kind": "dir",
+      "source": "kernel"
+    },
+    {
+      "event": "delete",
+      "path": "c",
+      "kind": "dir",
+      "source": "kernel"
+    },
+    {
+      "event": "create",
+      "path": "a",
+      "kind": "dir",
+      "source": "kernel"
+    }
+  ],
+  "actual_paths": {
+    "a": "dir",
+    "a/new.txt": "file",
+    "a/other.txt": "file",
+    "b": "dir",
+    "b/base.txt": "file"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "adapter": "fsnotify-naive",
+  "library": "fsnotify",
+  "library_version": "v1.10.1",
+  "scenario": "deep_mkdir_rename_parent",
+  "mode": "inject",
+  "repeat": 1,
+  "injected_delay_us": 100000,
+  "overflow_reported": false,
+  "missed_count": 4,
+  "missed": [
+    "moved/q",
+    "moved/q/r",
+    "moved/q/r/f.txt",
+    "moved/q/r/g.txt"
+  ],
+  "phantom_count": 0,
+  "phantom": [],
+  "initial_paths_count": 0,
+  "actual_paths_count": 5,
+  "minimized": true,
+  "original_event_count": 3,
+  "minimized_event_count": 1,
+  "replay": {
+    "paths": 1,
+    "overflow_reported": false
+  },
+  "events": [
+    {
+      "event": "create",
+      "path": "moved",
+      "kind": "dir",
+      "source": "kernel"
+    }
+  ],
+  "actual_paths": {
+    "moved": "dir",
+    "moved/q": "dir",
+    "moved/q/r": "dir",
+    "moved/q/r/f.txt": "file",
+    "moved/q/r/g.txt": "file"
+  }
+}
